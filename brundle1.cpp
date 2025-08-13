@@ -3,7 +3,6 @@
 #include <unistd.h> // for delay.
 #include <stdio.h>  // for the delay.
 #include <stdlib.h> // for delay purposes.
-#include <color.hpp>
 
 // this is what i have so far:
 // use define for 500000 value for usleep
